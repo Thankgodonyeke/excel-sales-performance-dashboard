@@ -67,6 +67,9 @@ Aspiring Junior Data Analyst
 Enugu, Nigeria  
 GitHub: [@Thankgodonyeke](https://github.com/Thankgodonyeke)
 
+Below is a preview of the interactive Excel Sales Performance Dashboard.
+
+
 ---
 
 *This is a learning portfolio project, not a report for a real client or employer.*
